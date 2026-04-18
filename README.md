@@ -1,8 +1,8 @@
 # Snake Neuroevolution
 
-Short description: Creating a snake AI using a genetic algorithm to evolve the weights and biases of a neural network.
+Creating a snake AI using a genetic algorithm to evolve the weights and biases of a neural network.
 
-Why it's useful: I wanted to combine my knowledge of genetic algorithms and neural networks and a simple game (Snake) seemed a good place to learn how.
+I wanted to combine my knowledge of genetic algorithms and neural networks and a simple game (Snake) seemed a good place to learn how.
 
 ## Installation
 
